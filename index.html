@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EEG/ECG Multichannel Plot</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.plot.ly/plotly-2.26.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>EEG/ECG Multichannel Plot</h1>
+            <p>Interactive visualization of EEG and ECG data with scrollable, zoomable plots</p>
+        </div>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Channel Selection:</label>
+                <div class="channel-selector" id="channelSelector">
+                    <!-- Channels will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <label>Quick Actions:</label>
+                <button class="btn btn-primary" data-action="selectAll">Select All</button>
+                <button class="btn btn-secondary" data-action="deselectAll">Deselect All</button>
+                <button class="btn btn-primary" data-action="selectEEG">EEG Only</button>
+                <button class="btn btn-primary" data-action="selectECG">ECG Only</button>
+            </div>
+            
+            <div class="control-group">
+                <label>Unit Display:</label>
+                <div class="unit-toggle">
+                    <label>
+                        <input type="radio" name="unitDisplay" value="original" checked>
+                        Original Units (μV/mV)
+                    </label>
+                    <label>
+                        <input type="radio" name="unitDisplay" value="normalized">
+                        Normalized (0-1)
+                    </label>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <label>Actions:</label>
+                <button class="btn btn-success" data-action="export">Export Plot</button>
+                <button class="btn btn-primary" data-action="resetZoom">Reset Zoom</button>
+            </div>
+        </div>
+        
+        <div class="plot-container">
+            <div id="plot"></div>
+        </div>
+        
+        <div class="info-panel">
+            <h4>Data Information</h4>
+            <div id="dataInfo">
+                <div class="loading">Loading data...</div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

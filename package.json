@@ -1,0 +1,23 @@
+{
+  "name": "eeg-ecg-multichannel-plot",
+  "version": "1.0.0",
+  "description": "Interactive EEG/ECG multichannel plotting application",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "dev": "npx http-server -p 8000 -c-1 -o"
+  },
+  "keywords": [
+    "eeg",
+    "ecg",
+    "plotting",
+    "visualization",
+    "biomedical",
+    "javascript"
+  ],
+  "author": "Assessment Project",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
