@@ -2,6 +2,8 @@
 
 An interactive web application for visualizing EEG and ECG data with scrollable, zoomable plots. Built with JavaScript and Plotly.js for real-time data exploration.
 
+![EEG/ECG Multichannel Plot Demo](QuasarGif.gif)
+
 ## ✨ Features
 
 ### 🎯 Core Functionality
